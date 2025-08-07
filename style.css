@@ -141,8 +141,20 @@ header {
   margin-top: auto;
 }
 
-
+/* Responsive styles */
 @media (max-width: 768px) {
+  .nav {
+    position: absolute;
+    top: 60px; /* header balandligi taxminan */
+    right: 0;
+    background: #111;
+    flex-direction: column;
+    width: 200px;
+    padding: 1rem;
+    display: none;
+    border-radius: 0 0 0 8px;
+  }
+
   .nav.show {
     display: flex;
   }
@@ -154,8 +166,6 @@ header {
 
   .hamburger {
     display: block;
-    display: none;
-
   }
 
   .hero {
@@ -177,14 +187,5 @@ header {
   .about img {
     max-width: 100%;
     margin-bottom: 1rem;
-  }
-}
-
-@media(max-width: 423px) {
-  .nav a{
-    display: none;
-  }
-  .hamburger {
-    display: inline-block;
   }
 }
